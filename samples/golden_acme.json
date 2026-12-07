@@ -1,0 +1,13 @@
+[
+  {"question": "What is the total amount due on the Northwind invoice?", "reference": "853.20 USD",
+   "expected_pages": [1], "expected_filename": "A_invoice_northwind.pdf"},
+  {"question": "When is the Northwind invoice due?", "reference": "April 2, 2026",
+   "expected_pages": [1], "expected_filename": "A_invoice_northwind.pdf"},
+  {"question": "What amount was approved for claim CLM-77821?", "reference": "2,980.50 USD out of 4,250.00 USD billed",
+   "expected_pages": [3], "expected_filename": "A_claim_CLM-77821.pdf"},
+  {"question": "Why was part of the physical therapy claim reduced?",
+   "reference": "Physical therapy (CPT 97110) exceeded the plan limit of 12 visits per calendar year.",
+   "expected_pages": [3], "expected_filename": "A_claim_CLM-77821.pdf"},
+  {"question": "How much was billed for CPT 97110?", "reference": "1,200.00",
+   "expected_pages": [2], "expected_filename": "A_claim_CLM-77821.pdf"}
+]

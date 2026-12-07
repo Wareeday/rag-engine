@@ -1,0 +1,12 @@
+[
+  {"question": "What is the proposal submission deadline?", "reference": "March 18, 2026 at 5:00 PM Pacific",
+   "expected_pages": [1], "expected_filename": "B_rfp_riverton_portal.pdf"},
+  {"question": "What is the maximum contract value?", "reference": "$1,200,000 over five years",
+   "expected_pages": [3], "expected_filename": "B_rfp_riverton_portal.pdf"},
+  {"question": "How quickly must a personal data breach be reported to the authority?", "reference": "Within 72 hours",
+   "expected_pages": [2], "expected_filename": "B_policy_data_retention.pdf"},
+  {"question": "How long must customer records be retained?", "reference": "7 years",
+   "expected_pages": [2], "expected_filename": "B_policy_data_retention.pdf"},
+  {"question": "What are the penalties for non-compliance?", "reference": "Fines of up to 4% of annual global turnover",
+   "expected_pages": [3], "expected_filename": "B_policy_data_retention.pdf"}
+]

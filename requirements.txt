@@ -1,0 +1,21 @@
+# Versions below are the ones the test-suite was run against. Pin = reproducible builds.
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+python-multipart==0.0.34
+pydantic==2.14.4
+pydantic-settings==2.16.4
+psycopg[binary,pool]==3.3.9
+psycopg-pool==3.3.3
+pymupdf==2.2
+fastembed==0.9.1
+numpy==2.5.4
+openai==3.65.0
+httpx==0.29.0
+streamlit==1.68.0
+pandas==3.0.6
+pytesseract==0.3.13
+pillow==13.0.0.post1
+# RAGAS API changes quickly between releases -> keep pinned
+ragas==0.4.4
+langchain-core==1.9.1
+langchain-openai==1.8.7
