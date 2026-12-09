@@ -8,13 +8,13 @@ psycopg[binary,pool]==3.3.9
 psycopg-pool==3.3.3
 pymupdf==2.2
 fastembed==0.9.1
-numpy==2.5.4
+numpy==2.2.6
 openai==3.65.0
 httpx==0.29.0
 streamlit==1.68.0
-pandas==3.0.6
+pandas==2.2.3
 pytesseract==0.3.13
-pillow==13.0.0.post1
+pillow==13.0.0
 # RAGAS API changes quickly between releases -> keep pinned
 ragas==0.4.4
 langchain-core==1.9.1
