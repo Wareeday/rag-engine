@@ -18,11 +18,20 @@ def search(
     top_k: int | None = None,
     rerank: bool = True,
 ) -> tuple[list[dict], dict]:
+    if top_k is None:
+        top_k = settings.rerank_top_k
+    if candidates is None:
+        candidates = settings.retrieve_k
+    if top_k <= 0:
+        raise ValueError("top_k must be positive")
+    if candidates <= 0:
+        raise ValueError("candidates must be positive")
+
     t0 = time.perf_counter()
     qv = get_embedder().embed_query(query)
     rows = conn.execute(
         "SELECT * FROM hybrid_search(%s::text, %s::vector, %s::int, %s::uuid[])",
-        (query, vec_literal(qv), candidates or settings.retrieve_k, doc_ids),
+        (query, vec_literal(qv), candidates, doc_ids),
     ).fetchall()
     hits = [dict(r) for r in rows]
     t1 = time.perf_counter()
@@ -37,7 +46,7 @@ def search(
             h["rerank_score"] = None
     t2 = time.perf_counter()
     timings = {"retrieve_ms": round((t1 - t0) * 1000), "rerank_ms": round((t2 - t1) * 1000)}
-    return hits[: top_k or settings.rerank_top_k], timings
+    return hits[:top_k], timings
 
 
 def to_source(h: dict, marker: str) -> dict:
